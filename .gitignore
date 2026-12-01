@@ -1,0 +1,12 @@
+# Données et modèles entraînés (plusieurs Go), à télécharger ou régénérer localement
+food-visual-instructions/
+checkpoints/
+
+# Notes de travail locales de Claude Code (contiennent des chemins de la machine)
+CLAUDE.md
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
