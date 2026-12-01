@@ -26,9 +26,8 @@ Tout le travail est dans un seul notebook : [captioning.ipynb](captioning.ipynb)
 | 4. Évaluation zero-shot | Métriques, et score de BLIP *avant* fine-tuning comme point de départ |
 | 5. Fine-tuning | Entropie croisée, AdamW, warmup + cosinus, sélection du meilleur epoch, sauvegarde |
 | 6. Évaluation | Scores après fine-tuning, comparaison au zero-shot, exemples illustrés image par image |
-| 7. Pistes | Améliorations possibles à budget de données constant |
-| 8. Phrases, phase 1 | Fine-tuning sur des pseudo-phrases construites sans nouvelle annotation |
-| 9. Phrases, phase 2 | Apprentissage par renforcement (SCST, référence RLOO, ancrage KL) |
+| 7. Phrases, phase 1 | Fine-tuning sur des pseudo-phrases construites sans nouvelle annotation |
+| 8. Phrases, phase 2 | Apprentissage par renforcement (SCST, référence RLOO, ancrage KL) |
 
 ### Preprocessing des noms
 
